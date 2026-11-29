@@ -89,11 +89,11 @@
     },
     {
       "name": "PS5 Payload Manager",
-      "filename": "ps5-payload-manager_v0.6.3.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-payload-manager_v0.6.3.elf",
+      "filename": "ps5-payload-manager_v0.6.4.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-payload-manager_v0.6.4.elf",
       "backup_url": null,
       "description": "This is pldmgr itself -- the tool our manifest schema targets compatibility with.",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -101,7 +101,7 @@
       "category": "System Utility",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
       "icon_key": "b2909d31d7234eaf2d016a77f98e62a71f77cf472ae65f23328c555e89996c84"
     }
   ]
