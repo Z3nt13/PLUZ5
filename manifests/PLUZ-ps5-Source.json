@@ -106,11 +106,11 @@
     },
     {
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.7.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.7.0.elf",
+      "filename": "NeoEnabler_v0.8.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.0.elf",
       "backup_url": null,
       "description": "port 8765",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -118,7 +118,7 @@
       "category": "Game Tools",
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
-      "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
+      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c"
     },
     {
@@ -310,11 +310,11 @@
     },
     {
       "name": "elfldr (itsPLK)",
-      "filename": "elfldr-itsPLK_v0.27-b57d0e9.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/elfldr-itsPLK_v0.27-b57d0e9.elf",
+      "filename": "elfldr-itsPLK_v0.28-8e1af35.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/elfldr-itsPLK_v0.28-8e1af35.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "0.27-b57d0e9",
+      "version": "0.28-8e1af35",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -322,7 +322,7 @@
       "category": "Network",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "116d023e9a6cb243d1d6c539b325bd0d140cc79de3afc3add5f34a98ccda4c93",
+      "checksum": "73949da600eaee2928fd2c59af264429d93156ffe7c237c3dec6107b82dfbf8f",
       "icon_key": "33a16891fe0d7363dec0575fcdc1748f3c699a738712fd184583e7caa7271f7f"
     },
     {
@@ -786,11 +786,11 @@
     },
     {
       "name": "PS5 Webkit Autoloader",
-      "filename": "ps5-webkit-autoloader_v0.8.4.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-webkit-autoloader_v0.8.4.elf",
+      "filename": "ps5-webkit-autoloader_v0.9.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-webkit-autoloader_v0.9.0.elf",
       "backup_url": null,
       "description": "Unified exploit autoloader -- umtx2 (FW 1.00-5.50), slopkit (9.00-12.00), p2jb (12.02-12.70).",
-      "version": "0.8.4",
+      "version": "0.9.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -798,7 +798,7 @@
       "category": "Kernel",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
       "icon_key": "613e43cadd088927853dc6edbf69e0e851d9829440de66b14c09f22729deabde"
     },
     {
