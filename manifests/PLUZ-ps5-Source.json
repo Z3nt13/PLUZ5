@@ -191,11 +191,11 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.13.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.13.elf",
+      "filename": "PatchDL-ps5-patchdl_v0.3.14.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.14.elf",
       "backup_url": null,
       "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.13",
+      "version": "0.3.14",
       "fw_min": "1.00",
       "fw_max": "13.60",
       "platform": "ps5",
@@ -203,7 +203,7 @@
       "category": "Game Tools",
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
-      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
+      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44"
     },
     {
@@ -514,11 +514,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta3.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.0.0-beta3.elf",
+      "filename": "onionHEN_v1.0.0-beta4.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.0.0-beta4.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta3",
+      "version": "1.0.0-beta4",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -526,7 +526,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
       "icon_key": "ec05f70c1b34b8595f0e80a5385317ec93f757834d530fd72783d156d4417754"
     },
     {
