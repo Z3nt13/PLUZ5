@@ -89,11 +89,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta5.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.0.0-beta5.elf",
+      "filename": "onionHEN_v1.0.0-beta6.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.0.0-beta6.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta5",
+      "version": "1.0.0-beta6",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -101,7 +101,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
+      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "icon_key": "ec05f70c1b34b8595f0e80a5385317ec93f757834d530fd72783d156d4417754"
     },
     {
