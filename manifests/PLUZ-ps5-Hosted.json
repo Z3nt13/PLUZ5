@@ -274,6 +274,24 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
+      "filename": "PatchDL-ps5-patchdl_v0.3.16.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.16.elf",
+      "backup_url": null,
+      "description": "FW 1.00-13.60 -- port 12880",
+      "version": "0.3.16",
+      "fw_min": "1.00",
+      "fw_max": "13.60",
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Game Tools",
+      "author": "knutwurst",
+      "author_url": "https://github.com/knutwurst",
+      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
+      "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
+      "retention": "current"
+    },
+    {
+      "name": "PatchDL / ps5-patchdl",
       "filename": "PatchDL-ps5-patchdl_v0.3.15.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.15.elf",
       "backup_url": null,
@@ -288,7 +306,7 @@
       "author_url": "https://github.com/knutwurst",
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "PatchDL / ps5-patchdl",
@@ -305,24 +323,6 @@
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
       "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
-      "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
-      "retention": "previous"
-    },
-    {
-      "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.13.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.13.elf",
-      "backup_url": null,
-      "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.13",
-      "fw_min": "1.00",
-      "fw_max": "13.60",
-      "platform": "ps5",
-      "hw_target": "P5U",
-      "category": "Game Tools",
-      "author": "knutwurst",
-      "author_url": "https://github.com/knutwurst",
-      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
       "retention": "previous-2"
     },
