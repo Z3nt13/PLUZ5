@@ -58,6 +58,24 @@
     },
     {
       "name": "BFpilot",
+      "filename": "BFpilot_v0.5.1.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/BFpilot_v0.5.1.elf",
+      "backup_url": null,
+      "description": "",
+      "version": "0.5.1",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "File Management",
+      "author": "ItsBlurf",
+      "author_url": "https://github.com/ItsBlurf",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "icon_key": "bde82469bde1c68f2ab67f356da72a52b540d11c3bf928dedd40afbfe2f6cb76",
+      "retention": "current"
+    },
+    {
+      "name": "BFpilot",
       "filename": "BFpilot_v0.5.0.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/BFpilot_v0.5.0.elf",
       "backup_url": null,
@@ -72,7 +90,7 @@
       "author_url": "https://github.com/ItsBlurf",
       "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
       "icon_key": "bde82469bde1c68f2ab67f356da72a52b540d11c3bf928dedd40afbfe2f6cb76",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "BFpilot",
@@ -90,7 +108,7 @@
       "author_url": "https://github.com/ItsBlurf",
       "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
       "icon_key": "bde82469bde1c68f2ab67f356da72a52b540d11c3bf928dedd40afbfe2f6cb76",
-      "retention": "previous"
+      "retention": "previous-2"
     },
     {
       "name": "BackPork",
