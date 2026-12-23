@@ -418,6 +418,24 @@
     },
     {
       "name": "ShadowMountPlus (Beta)",
+      "filename": "ShadowMountPlus-Beta_v1.7beta13.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ShadowMountPlus-Beta_v1.7beta13.elf",
+      "backup_url": null,
+      "description": "Slower-moving, more-tested track. Always kept regardless of retention count.",
+      "version": "1.7beta13",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": null,
+      "category": "Game Tools",
+      "author": "drakmor",
+      "author_url": "https://github.com/drakmor",
+      "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb",
+      "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
+      "retention": "current"
+    },
+    {
+      "name": "ShadowMountPlus (Beta)",
       "filename": "ShadowMountPlus-Beta_v1.7beta12.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ShadowMountPlus-Beta_v1.7beta12.elf",
       "backup_url": null,
@@ -432,7 +450,7 @@
       "author_url": "https://github.com/drakmor",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "ShadowMountPlus (Beta)",
@@ -450,7 +468,7 @@
       "author_url": "https://github.com/drakmor",
       "checksum": "7163472217a2390f5bcbe3b61a96963976f7b7bd84d960b8d926f35b9cbecf28",
       "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
-      "retention": "previous"
+      "retention": "previous-2"
     },
     {
       "name": "WelcomeHubActivator",
