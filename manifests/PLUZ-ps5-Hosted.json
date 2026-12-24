@@ -418,6 +418,24 @@
     },
     {
       "name": "ShadowMountPlus (Beta)",
+      "filename": "ShadowMountPlus-Beta_v1.7beta14a.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ShadowMountPlus-Beta_v1.7beta14a.elf",
+      "backup_url": null,
+      "description": "Slower-moving, more-tested track. Always kept regardless of retention count.",
+      "version": "1.7beta14a",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": null,
+      "category": "Game Tools",
+      "author": "drakmor",
+      "author_url": "https://github.com/drakmor",
+      "checksum": "5972bb863c056cbc8f01631386c091057dfdf00f0fdef2f18d8953672cec5808",
+      "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
+      "retention": "current"
+    },
+    {
+      "name": "ShadowMountPlus (Beta)",
       "filename": "ShadowMountPlus-Beta_v1.7beta13.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ShadowMountPlus-Beta_v1.7beta13.elf",
       "backup_url": null,
@@ -432,7 +450,7 @@
       "author_url": "https://github.com/drakmor",
       "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb",
       "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "ShadowMountPlus (Beta)",
@@ -450,7 +468,7 @@
       "author_url": "https://github.com/drakmor",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
-      "retention": "previous"
+      "retention": "previous-2"
     },
     {
       "name": "ShadowMountPlus (Beta)",
@@ -468,7 +486,25 @@
       "author_url": "https://github.com/drakmor",
       "checksum": "7163472217a2390f5bcbe3b61a96963976f7b7bd84d960b8d926f35b9cbecf28",
       "icon_key": "2a1985fe1771dd7c0d8a8493a06b3f524493fadcbe1095ab0f29d1c095e92842",
-      "retention": "previous-2"
+      "retention": "previous-3"
+    },
+    {
+      "name": "WelcomeHubActivator",
+      "filename": "WelcomeHubActivator_v1.3.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/WelcomeHubActivator_v1.3.0.elf",
+      "backup_url": null,
+      "description": "One-shot; persists across reboots. Binary: `WelcomeHubActivator-ghost1372_v1.0.0.elf`. Backs up `app.db` \u2192 `app.bckdb` before edit.",
+      "version": "1.3.0",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Activation & Spoof",
+      "author": "ghost1372",
+      "author_url": "https://github.com/ghost1372",
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "icon_key": "3ea03c591845792f8ac9aaefdb82b9355590a3815ced14c68379a7617e2d78f3",
+      "retention": "current"
     },
     {
       "name": "WelcomeHubActivator",
@@ -486,7 +522,7 @@
       "author_url": "https://github.com/ghost1372",
       "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
       "icon_key": "3ea03c591845792f8ac9aaefdb82b9355590a3815ced14c68379a7617e2d78f3",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "apr-emu-updater",

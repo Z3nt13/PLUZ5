@@ -21,11 +21,11 @@
     },
     {
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator_v1.2.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/WelcomeHubActivator_v1.2.0.elf",
+      "filename": "WelcomeHubActivator_v1.3.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/WelcomeHubActivator_v1.3.0.elf",
       "backup_url": null,
       "description": "One-shot; persists across reboots. Binary: `WelcomeHubActivator-ghost1372_v1.0.0.elf`. Backs up `app.db` \u2192 `app.bckdb` before edit.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -33,7 +33,7 @@
       "category": "Activation & Spoof",
       "author": "ghost1372",
       "author_url": "https://github.com/ghost1372",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
       "icon_key": "3ea03c591845792f8ac9aaefdb82b9355590a3815ced14c68379a7617e2d78f3"
     },
     {
