@@ -742,6 +742,24 @@
     },
     {
       "name": "garlic-savemgr",
+      "filename": "garlic-savemgr-default2_v2.0.8-sdk-src.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.8-sdk-src.elf",
+      "backup_url": null,
+      "description": "port 8082",
+      "version": "2.0.8-sdk-src",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Game Tools",
+      "author": "earthonion",
+      "author_url": "https://github.com/earthonion",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
+      "retention": "current"
+    },
+    {
+      "name": "garlic-savemgr",
       "filename": "garlic-savemgr-default2_v2.0.8.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.8.elf",
       "backup_url": null,
@@ -756,7 +774,7 @@
       "author_url": "https://github.com/earthonion",
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "garlic-savemgr",
@@ -773,24 +791,6 @@
       "author": "earthonion",
       "author_url": "https://github.com/earthonion",
       "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
-      "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
-      "retention": "previous"
-    },
-    {
-      "name": "garlic-savemgr",
-      "filename": "garlic-savemgr-default2_v2.0.4.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.4.elf",
-      "backup_url": null,
-      "description": "port 8082",
-      "version": "2.0.4",
-      "fw_min": null,
-      "fw_max": null,
-      "platform": "ps5",
-      "hw_target": "P5U",
-      "category": "Game Tools",
-      "author": "earthonion",
-      "author_url": "https://github.com/earthonion",
-      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
       "retention": "previous-2"
     },
