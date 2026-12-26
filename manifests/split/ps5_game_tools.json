@@ -72,11 +72,11 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.18.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.18.elf",
+      "filename": "PatchDL-ps5-patchdl_v0.3.19.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.19.elf",
       "backup_url": null,
       "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "fw_min": "1.00",
       "fw_max": "13.60",
       "platform": "ps5",
@@ -84,7 +84,7 @@
       "category": "Game Tools",
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44"
     },
     {

@@ -140,11 +140,11 @@
     },
     {
       "name": "PS5 Account Activator",
-      "filename": "PS5-Account-Activator_v2.1.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PS5-Account-Activator_v2.1.0.elf",
+      "filename": "PS5-Account-Activator_v2.3.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PS5-Account-Activator_v2.3.0.elf",
       "backup_url": null,
       "description": "port 9021",
-      "version": "2.1.0",
+      "version": "2.3.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -152,7 +152,7 @@
       "category": "Activation & Spoof",
       "author": "Epinorr",
       "author_url": "https://github.com/Epinorr",
-      "checksum": "92ef418c503aea340b058485b42f917f2ceedcc4b64acd6867d20cc30c9e93ff",
+      "checksum": "b36a9d4890be2c7fb40db399a3b80a34ffe365ebc76ae7cd69c553472aca64c6",
       "icon_key": "af36cb25598f378eb8e0cc24bd4921b84f0bc222bf8dffea1e7b910555b71551"
     },
     {
@@ -191,11 +191,11 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.18.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.18.elf",
+      "filename": "PatchDL-ps5-patchdl_v0.3.19.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.19.elf",
       "backup_url": null,
       "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "fw_min": "1.00",
       "fw_max": "13.60",
       "platform": "ps5",
@@ -203,7 +203,7 @@
       "category": "Game Tools",
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44"
     },
     {
@@ -259,11 +259,11 @@
     },
     {
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator_v1.3.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/WelcomeHubActivator_v1.3.0.elf",
+      "filename": "WelcomeHubActivator_v1.4.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/WelcomeHubActivator_v1.4.0.elf",
       "backup_url": null,
       "description": "One-shot; persists across reboots. Binary: `WelcomeHubActivator-ghost1372_v1.0.0.elf`. Backs up `app.db` \u2192 `app.bckdb` before edit.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -271,7 +271,7 @@
       "category": "Activation & Spoof",
       "author": "ghost1372",
       "author_url": "https://github.com/ghost1372",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
       "icon_key": "3ea03c591845792f8ac9aaefdb82b9355590a3815ced14c68379a7617e2d78f3"
     },
     {
@@ -293,11 +293,11 @@
     },
     {
       "name": "ELF Launcher (X-F1REBALL-X)",
-      "filename": "elf-launcher_v2.1.7.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/elf-launcher_v2.1.7.elf",
+      "filename": "elf-launcher_v2.1.8.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/elf-launcher_v2.1.8.elf",
       "backup_url": null,
       "description": "port 1000",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -305,7 +305,7 @@
       "category": "File Management",
       "author": "X-F1REBALL-X",
       "author_url": "https://github.com/X-F1REBALL-X",
-      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9",
+      "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
       "icon_key": "bfee8d2b9cff381e5ab4c29373a2f43761f2f48b58b247d4bae577823429b259"
     },
     {
