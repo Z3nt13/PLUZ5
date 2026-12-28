@@ -106,11 +106,11 @@
     },
     {
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.8.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.0.elf",
+      "filename": "NeoEnabler_v0.8.1.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.1.elf",
       "backup_url": null,
       "description": "port 8765",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -118,7 +118,7 @@
       "category": "Game Tools",
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
-      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c"
     },
     {
@@ -191,11 +191,11 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.19.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.19.elf",
+      "filename": "PatchDL-ps5-patchdl_v0.3.20.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.20.elf",
       "backup_url": null,
       "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.19",
+      "version": "0.3.20",
       "fw_min": "1.00",
       "fw_max": "13.60",
       "platform": "ps5",
@@ -203,7 +203,7 @@
       "category": "Game Tools",
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
-      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44"
     },
     {
@@ -412,11 +412,11 @@
     },
     {
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr-default2_v2.0.8-sdk-src.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.8-sdk-src.elf",
+      "filename": "garlic-savemgr-default2_v2.0.12.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.12.elf",
       "backup_url": null,
       "description": "port 8082",
-      "version": "2.0.8-sdk-src",
+      "version": "2.0.12",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -424,7 +424,7 @@
       "category": "Game Tools",
       "author": "earthonion",
       "author_url": "https://github.com/earthonion",
-      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911"
     },
     {

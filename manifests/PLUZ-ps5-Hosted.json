@@ -202,6 +202,24 @@
     },
     {
       "name": "NeoEnabler",
+      "filename": "NeoEnabler_v0.8.1.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.1.elf",
+      "backup_url": null,
+      "description": "port 8765",
+      "version": "0.8.1",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Game Tools",
+      "author": "gasb07",
+      "author_url": "https://github.com/gasb07",
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c",
+      "retention": "current"
+    },
+    {
+      "name": "NeoEnabler",
       "filename": "NeoEnabler_v0.8.0.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.0.elf",
       "backup_url": null,
@@ -216,7 +234,7 @@
       "author_url": "https://github.com/gasb07",
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "NeoEnabler",
@@ -233,24 +251,6 @@
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
       "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
-      "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c",
-      "retention": "previous"
-    },
-    {
-      "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.6.2.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.6.2.elf",
-      "backup_url": null,
-      "description": "port 8765",
-      "version": "0.6.2",
-      "fw_min": null,
-      "fw_max": null,
-      "platform": "ps5",
-      "hw_target": "P5U",
-      "category": "Game Tools",
-      "author": "gasb07",
-      "author_url": "https://github.com/gasb07",
-      "checksum": "c0506bd055820a199ddae59a475686fdcf6f832f94594870ba41cee9b3fce1be",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c",
       "retention": "previous-2"
     },
@@ -346,6 +346,24 @@
     },
     {
       "name": "PatchDL / ps5-patchdl",
+      "filename": "PatchDL-ps5-patchdl_v0.3.20.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.20.elf",
+      "backup_url": null,
+      "description": "FW 1.00-13.60 -- port 12880",
+      "version": "0.3.20",
+      "fw_min": "1.00",
+      "fw_max": "13.60",
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Game Tools",
+      "author": "knutwurst",
+      "author_url": "https://github.com/knutwurst",
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
+      "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
+      "retention": "current"
+    },
+    {
+      "name": "PatchDL / ps5-patchdl",
       "filename": "PatchDL-ps5-patchdl_v0.3.19.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.19.elf",
       "backup_url": null,
@@ -360,7 +378,7 @@
       "author_url": "https://github.com/knutwurst",
       "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "PatchDL / ps5-patchdl",
@@ -377,24 +395,6 @@
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
-      "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
-      "retention": "previous"
-    },
-    {
-      "name": "PatchDL / ps5-patchdl",
-      "filename": "PatchDL-ps5-patchdl_v0.3.17.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/PatchDL-ps5-patchdl_v0.3.17.elf",
-      "backup_url": null,
-      "description": "FW 1.00-13.60 -- port 12880",
-      "version": "0.3.17",
-      "fw_min": "1.00",
-      "fw_max": "13.60",
-      "platform": "ps5",
-      "hw_target": "P5U",
-      "category": "Game Tools",
-      "author": "knutwurst",
-      "author_url": "https://github.com/knutwurst",
-      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "icon_key": "eebb54d06878b0d108bd68292fb24fe2db05462011e91039b9dfea615112eb44",
       "retention": "previous-2"
     },
@@ -832,6 +832,24 @@
     },
     {
       "name": "garlic-savemgr",
+      "filename": "garlic-savemgr-default2_v2.0.12.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.12.elf",
+      "backup_url": null,
+      "description": "port 8082",
+      "version": "2.0.12",
+      "fw_min": null,
+      "fw_max": null,
+      "platform": "ps5",
+      "hw_target": "P5U",
+      "category": "Game Tools",
+      "author": "earthonion",
+      "author_url": "https://github.com/earthonion",
+      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
+      "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
+      "retention": "current"
+    },
+    {
+      "name": "garlic-savemgr",
       "filename": "garlic-savemgr-default2_v2.0.8-sdk-src.elf",
       "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.8-sdk-src.elf",
       "backup_url": null,
@@ -846,7 +864,7 @@
       "author_url": "https://github.com/earthonion",
       "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
-      "retention": "current"
+      "retention": "previous"
     },
     {
       "name": "garlic-savemgr",
@@ -863,24 +881,6 @@
       "author": "earthonion",
       "author_url": "https://github.com/earthonion",
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-      "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
-      "retention": "previous"
-    },
-    {
-      "name": "garlic-savemgr",
-      "filename": "garlic-savemgr-default2_v2.0.6.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.6.elf",
-      "backup_url": null,
-      "description": "port 8082",
-      "version": "2.0.6",
-      "fw_min": null,
-      "fw_max": null,
-      "platform": "ps5",
-      "hw_target": "P5U",
-      "category": "Game Tools",
-      "author": "earthonion",
-      "author_url": "https://github.com/earthonion",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911",
       "retention": "previous-2"
     },
