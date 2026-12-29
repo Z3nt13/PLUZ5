@@ -55,11 +55,11 @@
     },
     {
       "name": "PS5 PKG Manager (itsPLK)",
-      "filename": "ps5-pkg-manager_v1.5.1.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-pkg-manager_v1.5.1.elf",
+      "filename": "ps5-pkg-manager_v1.5.2.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/ps5-pkg-manager_v1.5.2.elf",
       "backup_url": null,
       "description": "Console-side PKG browser and installer (pkgmgr.elf). Scans USB and SMB shares for PKG files and installs them directly on the PS5. GPL-3.0.",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -67,7 +67,7 @@
       "category": "File Management",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "icon_key": "7b43636affbbd1e99ba6740be824b0c31672a98498622aa5df54ed9f5cb79f82"
     },
     {
