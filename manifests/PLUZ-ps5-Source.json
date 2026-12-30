@@ -106,11 +106,11 @@
     },
     {
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.8.1.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.1.elf",
+      "filename": "NeoEnabler_v0.9.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.9.0.elf",
       "backup_url": null,
       "description": "port 8765",
-      "version": "0.8.1",
+      "version": "0.9.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -118,7 +118,7 @@
       "category": "Game Tools",
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c"
     },
     {
@@ -514,11 +514,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.0.0-beta9.elf",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/onionHEN_v1.1.0.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta9",
+      "version": "1.1.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -526,7 +526,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "icon_key": "ec05f70c1b34b8595f0e80a5385317ec93f757834d530fd72783d156d4417754"
     },
     {

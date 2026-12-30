@@ -38,11 +38,11 @@
     },
     {
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.8.1.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.8.1.elf",
+      "filename": "NeoEnabler_v0.9.0.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.9.0.elf",
       "backup_url": null,
       "description": "port 8765",
-      "version": "0.8.1",
+      "version": "0.9.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -50,7 +50,7 @@
       "category": "Game Tools",
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c"
     },
     {
