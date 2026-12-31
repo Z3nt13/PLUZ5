@@ -38,11 +38,11 @@
     },
     {
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.9.0.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.9.0.elf",
+      "filename": "NeoEnabler_v0.9.1.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/NeoEnabler_v0.9.1.elf",
       "backup_url": null,
       "description": "port 8765",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -50,7 +50,7 @@
       "category": "Game Tools",
       "author": "gasb07",
       "author_url": "https://github.com/gasb07",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "icon_key": "fa264d2b3bbac7c54d5bc3b37b8c5bcc1d3f713fc287536e70f636d96b2cdc6c"
     },
     {
@@ -140,11 +140,11 @@
     },
     {
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr-default2_v2.0.12.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.12.elf",
+      "filename": "garlic-savemgr-default2_v2.0.16.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.16.elf",
       "backup_url": null,
       "description": "port 8082",
-      "version": "2.0.12",
+      "version": "2.0.16",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -152,7 +152,7 @@
       "category": "Game Tools",
       "author": "earthonion",
       "author_url": "https://github.com/earthonion",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911"
     }
   ]
