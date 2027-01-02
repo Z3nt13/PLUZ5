@@ -140,11 +140,11 @@
     },
     {
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr-default2_v2.0.21.elf",
-      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.21.elf",
+      "filename": "garlic-savemgr-default2_v2.0.24.elf",
+      "url": "https://raw.githubusercontent.com/Z3nt13/PLUZ5/main/payloads/garlic-savemgr-default2_v2.0.24.elf",
       "backup_url": null,
       "description": "port 8082",
-      "version": "2.0.21",
+      "version": "2.0.24",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -152,7 +152,7 @@
       "category": "Game Tools",
       "author": "earthonion",
       "author_url": "https://github.com/earthonion",
-      "checksum": "4cb5cd6b8f186c99cd5f6bfbdacdd1b33d09d80e8ccdd199c3c565b3b295c41a",
+      "checksum": "6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39",
       "icon_key": "2fc0ab0cb7d11357d732e862d3dd9cdb88d37f205b634955ae13c8d316462911"
     }
   ]
